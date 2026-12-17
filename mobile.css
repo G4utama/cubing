@@ -1,0 +1,26 @@
+header,
+main,
+footer {
+    padding: 1em;
+}
+
+nav a,
+.tabs a {
+    padding: 8px 12px;
+}
+
+.grid {
+    grid-template-columns: 1fr;
+}
+
+.home {
+    grid-template-columns: repeat(2,1fr);
+}
+
+img{
+    width: 64px;
+}
+
+.card img{
+    width: 96px;
+}

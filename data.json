@@ -1,0 +1,320 @@
+[
+    {
+        "id": "3x3",
+        "name": "3x3",
+        "sets": [
+            "OLL",
+            "PLL",
+            "COLL",
+            "OH-OLL",
+            "OH-PLL"
+        ],
+        "method": [
+            {
+                "text": [
+                    "There are 3 principal speedcubing methods: CFOP, ROUX, ZZ."
+                ]
+            },
+            {
+                "title": "CFOP",
+                "text": [
+                    "CFOP is the most common method used in speedcubing and consists of 4 steps:"
+                ],
+                "list": [
+                    "Cross",
+                    "F2L (First 2 Layer)",
+                    "OLL (Orientation of the Last Layer) [57 alg]",
+                    "PLL (Permutation of Last Layer) [21 alg]"
+                ],
+                "step": "CFOP"
+            },
+            {
+                "title": "ROUX",
+                "text": [
+                    "ROUX consists of 4 steps:"
+                ],
+                "list": [
+                    "FB (First Block)",
+                    "SB (Second Block)",
+                    {
+                        "text": "CLL (Corner of the Last Layer), there's 2 options:",
+                        "options": [
+                            "CMLL (Corner without M of the Last Layer) [42 alg]",
+                            "COLL (Corner Orientation of the Last Layer) [42 alg]"
+                        ]
+                    },
+                    "L6E (Last 6 Edges)"
+                ],
+                "step": "ROUX"
+            },
+            {
+                "title": "ZZ",
+                "text": [
+                    "ZZ consists of 3 steps:"
+                ],
+                "list": [
+                    "EO (Edge Orientation) + Cross",
+                    "F2L (First 2 Layer) without cube rotation",
+                    {
+                        "text": "LL (Last Layer), there's 2 options:",
+                        "options": [
+                            "ZBLL (ZB Last Layer) [493 alg]",
+                            "COLL (Corner Orientation of the Last Layer) + EPLL (Edge Permutation of Last Layer) [42+4 alg]"
+                        ]
+                    }
+                ],
+                "step": "ZZ"
+            }
+        ],
+        "notation": [
+            {
+                "text": [
+                    "There are 6 basic moves, bases on the faces of the cube: <strong id=\"U\">U</strong>p, <strong id=\"D\">D</strong>own, <strong id=\"R\">R</strong>ight, <strong id=\"L\">L</strong>eft, <strong id=\"F\">F</strong>ront, <strong id=\"B\">B</strong>ack."
+                ]
+            },
+            {
+                "title": "Clockwise turns",
+                "text": [
+                    "A letter by itself means to turn the face clockwise [90°]."
+                ],
+                "step": "3x3_cw"
+            },
+            {
+                "title": "Counterclockwise turns",
+                "text": [
+                    "A letter followed by an apostrophe means to turn the face counterclockwise [-90°]."
+                ],
+                "step": "3x3_ccw"
+            },
+            {
+                "title": "Double turns",
+                "text": [
+                    "A letter followed by a 2 means to turn the face twice [180°]."
+                ],
+                "step": "3x3_double"
+            },
+            {
+                "title": "Slice turns",
+                "text": [
+                    "Slice moves only turn the middle layer. M, E, S follow L, D, F respectively. There're also M', E', S' and M2, E2, S2"
+                ],
+                "step": "3x3_slice"
+            },
+            {
+                "title": "Cube rotations",
+                "text": [
+                    "The cube rotations are written as the x, y, z axes. There are also x', y', z'."
+                ],
+                "step": "3x3_rotation"
+            }
+        ]
+    },
+    {
+        "id": "2x2",
+        "name": "2x2",
+        "sets": [
+            "OLL",
+            "PBL"
+        ],
+        "method": [
+            {
+                "title": "Ortega",
+                "text": [
+                    "Ortega consists of 3 steps:"
+                ],
+                "list": [
+                    "OFL (Orientate First Layer)",
+                    "OLL (Orientate Last Layer) [7 alg]",
+                    "PBL (Permutate Both Layer) [9 alg]"
+                ],
+                "step": "Ortega"
+            },
+            {
+                "title": "EG",
+                "text": [
+                    "EG consists of 2 steps:"
+                ],
+                "list": [
+                    "OFL (Orientate First Layer)",
+                    {
+                        "text": "There's 3 options, depending on the bottom face permutation:",
+                        "options": [
+                            "if bottom face is solved: CLL [42 alg]",
+                            "if bottom face need a T perm: EG1 [42 alg]",
+                            "if bottom face need a Y perm: EG2 [42 alg]"
+                        ]
+                    }
+                ],
+                "step": "CLL"
+            },
+            {
+                "step": "EG1"
+            },
+            {
+                "step": "EG2"
+            }
+        ]
+    },
+    {
+        "id": "4x4",
+        "name": "4x4",
+        "sets": [
+            "OLL"
+        ],
+        "method": [
+            {
+                "title": "Yau",
+                "text": [
+                    "Ortega consists of 6 steps:"
+                ],
+                "list": [
+                    "F2C (First 2 Center)",
+                    "F3E (First 3 Edge)",
+                    "L4C (Last 4 Center)",
+                    "LCE (Last Cross Edge)",
+                    "L8E (Last 8 Edge)",
+                    "3x3 Stage"
+                ],
+                "step": "Yau"
+            }
+        ]
+    },
+    {
+        "id": "megaminx",
+        "name": "Megaminx",
+        "sets": [
+            "EO",
+            "CO",
+            "EP",
+            "CP"
+        ],
+        "method": [
+            {
+                "title": "Beginner",
+                "text": [
+                    "Beginner consists of 7 steps:"
+                ],
+                "list": [
+                    "Star",
+                    "F2L",
+                    "S2L",
+                    "EO (Edge Orientation)[3 alg]",
+                    "CO (Corner Orientation)[16 alg]",
+                    "EP (Edge Permutation)[5 alg]",
+                    "CP (Corner Permutation)[15 alg]"
+                ],
+                "step": "Beginner-mega"
+            }
+        ],
+        "notation": [
+            {
+                "text": [
+                    "There are 4 basic moves, and 2 useful moves."
+                ],
+                "step": "megaminx"
+            }
+        ]
+    },
+    {
+        "id": "pyra",
+        "name": "Pyraminx",
+        "sets": [
+            "L3C",
+            "L3E"
+        ],
+        "method": [
+            {
+                "title": "Top First",
+                "text": [
+                    "Top First consists of 4 steps:"
+                ],
+                "list": [
+                    "Orientate Tips",
+                    "Top Edges",
+                    "L3C (Last 3 Centers) [10 alg]",
+                    "L3E (Last 3 Edges) [5 alg]"
+                ],
+                "step": "TopFirst"
+            }
+        ],
+        "notation": [
+            {
+                "text": [
+                    "There are 4 basic moves, based on the top opposite to each face. In addition there is the D move. There're also R', L', U', B', D'."
+                ],
+                "step": "pyra"
+            }
+        ]
+    },
+    {
+        "id": "skewb",
+        "name": "Skewb",
+        "sets": [
+            "LL",
+            "L4C"
+        ],
+        "method": [
+            {
+                "title": "LLC",
+                "text": [
+                    "LLC (Layer Layer Center) consists of 3 steps:"
+                ],
+                "list": [
+                    "FL (First Layer)",
+                    "LL (Last Layer)[11 alg]",
+                    "L4C (Last 4 Center) [3 alg]"
+                ],
+                "step": "LLC"
+            }
+        ],
+        "notation": [
+            {
+                "text": [
+                    "There are 4 basic moves, based on the 4 top corner. There're also R', L', F', U'."
+                ],
+                "step": "skewb"
+            }
+        ]
+    },
+    {
+        "id": "SQ1",
+        "name": "Square-1",
+        "sets": [
+            "CP+DF",
+            "PLL"
+        ],
+        "method": [
+            {
+                "title": "Lin",
+                "text": [
+                    "Lin consists of 4 steps:"
+                ],
+                "list": [
+                    "Cube Shape",
+                    "F2B (First 2 Block)",
+                    "DF+CP (Down Front + Corner Permutation) [6 alg]",
+                    "EPLL (Edge Permutate Last Layer) [4 alg]"
+                ],
+                "step": "Lin"
+            }
+        ],
+        "notation": [
+            {
+                "text": [
+                    "There are 2 basic moves:"
+                ],
+                "list": [
+                    "/ indicate a slice move",
+                    {
+                        "text": "(x,y) indicates a rotation.",
+                        "options": [
+                            "x for the upper layer, y for the bottom layer.",
+                            "x and y can range from -6 to 6.",
+                            "Each number indicates a rotation of 30° clockwise if positive and counterclockwise if negative."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
