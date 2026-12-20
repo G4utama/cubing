@@ -1,0 +1,13 @@
+{
+    "scramble": "L U' L' R B U R L' B' R B u l' r",
+    "steps": [
+        {
+            "name": "V",
+            "image": "assets/pyra/method/V.png"
+        },
+        {
+            "name": "L4E",
+            "image": "assets/pyra/method/solved.png"
+        }
+    ]
+}

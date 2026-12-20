@@ -1,0 +1,18 @@
+[
+    {
+		"image": "assets/fto/x.png",
+		"move": "x"
+    },
+    {
+        "image": "assets/fto/y.png",
+        "move": "y"
+    },
+    {
+        "image": "assets/fto/z.png",
+        "move": "z"
+    },
+    {
+		"image": "assets/fto/Bx.png",
+		"move": "Bx"
+    }
+]

@@ -3,11 +3,11 @@
     "steps": [
         {
             "name": "OFL",
-            "image": "image/2x2/method/OFL-EG2.png"
+            "image": "assets/2x2/method/OFL-EG2.png"
         },
         {
             "name": "EG2",
-            "image": "image/2x2/method/solved.png"
+            "image": "assets/2x2/method/solved.png"
         }
     ]
 }

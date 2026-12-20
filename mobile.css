@@ -17,10 +17,22 @@ nav a,
     grid-template-columns: repeat(2,1fr);
 }
 
+.home .card:first-child .sets {
+    grid-template-columns: 1fr 1fr;
+}
+
+.home .card:first-child .sets a:last-child:nth-child(odd) {
+    grid-column: span 1;
+}
+
 img{
     width: 64px;
 }
 
 .card img{
     width: 96px;
+}
+
+.sets img {
+    width: 32px;
 }

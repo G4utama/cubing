@@ -3,15 +3,15 @@
     "steps": [
         {
             "name": "OFL",
-            "image": "image/2x2/method/OFL-OLL.png"
+            "image": "assets/2x2/method/OFL-OLL.png"
         },
         {
             "name": "OLL",
-            "image": "image/2x2/method/OLL-PBL.png"
+            "image": "assets/2x2/method/OLL-PBL.png"
         },
         {
             "name": "PBL",
-            "image": "image/2x2/method/solved.png"
+            "image": "assets/2x2/method/solved.png"
         }
     ]
 }

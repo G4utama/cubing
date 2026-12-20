@@ -3,19 +3,19 @@
     "steps": [
         {
             "name": "EO",
-            "image": "image/3x3/method/EO-F2L.png"
+            "image": "assets/3x3/method/EO-F2L.png"
         },
         {
             "name": "F2L",
-            "image": "image/3x3/method/F2L-COLL.png"
+            "image": "assets/3x3/method/F2L-COLL.png"
         },
         {
             "name": "COLL",
-            "image": "image/3x3/method/COLL-EPLL.png"
+            "image": "assets/3x3/method/COLL-EPLL.png"
         },
         {
             "name": "EPLL",
-            "image": "image/3x3/method/solved.png"
+            "image": "assets/3x3/method/solved.png"
         }
     ]
 }

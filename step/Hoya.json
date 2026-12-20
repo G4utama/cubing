@@ -1,0 +1,25 @@
+{
+    "scramble": "R' D2 L' F' U2 F U2 D2 F D2 B2 D2 L F2 L2 R' U' R2 D' Uw2 B' Rw2 F' R Uw2 Rw2 U2 Fw2 D2 R2 L2 Uw Fw2 Uw' B2 R F' D' B' Rw Uw' D2 Rw U2",
+    "steps": [
+        {
+            "name": "F4C",
+            "image": "assets/4x4/method/F4C-cross.png"
+        },
+        {
+            "name": "Cross",
+            "image": "assets/4x4/method/cross-L2C.png"
+        },
+        {
+            "name": "L2C",
+            "image": "assets/4x4/method/L2C-L8E.png"
+        },
+        {
+            "name": "L8E",
+            "image": "assets/4x4/method/L8E-3x3.png"
+        },
+        {
+            "name": "3x3",
+            "image": "assets/4x4/method/solved.png"
+        }
+    ]
+}

@@ -1,26 +1,26 @@
 [
     {
-		"image": "image/megaminx/R.png",
+		"image": "assets/megaminx/R.png",
 		"move": "R"
     },
     {
-        "image": "image/megaminx/L.png",
+        "image": "assets/megaminx/L.png",
         "move": "L"
     },
     {
-        "image": "image/megaminx/U.png",
+        "image": "assets/megaminx/U.png",
         "move": "U"
     },
     {
-        "image": "image/megaminx/F.png",
+        "image": "assets/megaminx/F.png",
         "move": "F"
     },
     {
-        "image": "image/megaminx/DR.png",
+        "image": "assets/megaminx/DR.png",
         "move": "DR"
     },
     {
-        "image": "image/megaminx/BR.png",
+        "image": "assets/megaminx/BR.png",
         "move": "BR"
     }
 ]

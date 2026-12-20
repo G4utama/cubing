@@ -3,27 +3,27 @@
     "steps": [
         {
             "name": "F2C",
-            "image": "image/4x4/method/F2C-F3E.png"
+            "image": "assets/4x4/method/F2C-F3E.png"
         },
         {
             "name": "F3E",
-            "image": "image/4x4/method/F3E-L4C.png"
+            "image": "assets/4x4/method/F3E-L4C.png"
         },
         {
             "name": "L4C",
-            "image": "image/4x4/method/L4C-LCE.png"
+            "image": "assets/4x4/method/L4C-LCE.png"
         },
         {
             "name": "LCE",
-            "image": "image/4x4/method/LCE-L8E.png"
+            "image": "assets/4x4/method/LCE-L8E.png"
         },
         {
             "name": "L8E",
-            "image": "image/4x4/method/L8E-3x3.png"
+            "image": "assets/4x4/method/L8E-3x3.png"
         },
         {
             "name": "3x3",
-            "image": "image/4x4/method/solved.png"
+            "image": "assets/4x4/method/solved.png"
         }
     ]
 }

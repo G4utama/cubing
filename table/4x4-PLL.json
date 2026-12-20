@@ -1,0 +1,175 @@
+[
+    {
+        "name": "Pj",
+        "image": "assets/4x4/PLL/Pj.png",
+        "algorithm": [
+            "R U R' U' R' F R2 U' R' U' R U R' F' U' [P] U'", 
+            "T perm + U' [P] U'"
+        ]
+    },
+    {
+        "name": "Ba",
+        "image": "assets/4x4/PLL/Ba.png",
+        "algorithm": [
+            "[P] U R U R' F' R U R' U' R' F R2 U' R'",
+            "[P] U + Jb perm"
+        ]
+    },
+    {
+        "name": "Bb",
+        "image": "assets/4x4/PLL/Bb.png",
+        "algorithm": [
+            "R U R' U' R' F R2 U' R' [P] U R U R' F'",
+            "T perm (1° part) + [P] + T perm (2° part)"
+        ]
+    },
+    {
+        "name": "Ca",
+        "image": "assets/4x4/PLL/Ca.png",
+        "algorithm": [
+            "[P] R2 F R U R U' R' F' R U2 R' U2 R",
+            "[P] + Rb perm"
+        ]
+    },
+    {
+        "name": "Cb",
+        "image": "assets/4x4/PLL/Cb.png",
+        "algorithm": [
+            "[P] R U' R' U' R U R D R' U' R D' R' U2 R'",
+            "[P] + Ra perm"
+        ]
+    },
+    {
+        "name": "Da",
+        "image": "assets/4x4/PLL/Da.png",
+        "algorithm": [
+            "x R2 F R F' R U2 r' U r U2 x' U [P]",
+            "Ja perm + U [P]"
+        ]
+    },
+    {
+        "name": "Db",
+        "image": "assets/4x4/PLL/Db.png",
+        "algorithm": [
+            "R U R' F' R U R' U' R' F R2 U' R' [P]",
+            "Jb perm + [P]"
+        ]
+    },
+    {
+        "name": "Ka",
+        "image": "assets/4x4/PLL/Ka.png",
+        "algorithm": [
+            "[P] x R2 D2 R U R' D2 R U' R",
+            "[P] + Ab perm"
+        ]
+    },
+    {
+        "name": "Kb",
+        "image": "assets/4x4/PLL/Kb.png",
+        "algorithm": [
+            "[P] U x R' U R' D2 R U' R' D2 R2",
+            "[P] U + Aa perm"
+        ]
+    },
+    {
+        "name": "M",
+        "image": "assets/4x4/PLL/M.png",
+        "algorithm": [
+            "R U R' U' R' F R2 U' R' U' R U R' F' [P]", 
+            "T perm + [P]"
+        ]
+    },
+    {
+        "name": "Pa",
+        "image": "assets/4x4/PLL/Pa.png",
+        "algorithm": [
+            "R U R' F' R U R' U' R' F R2 U' R' U' [P]",
+            "Jb perm + [P]"
+        ]
+    },
+    {
+        "name": "Pb",
+        "image": "assets/4x4/PLL/Pb.png",
+        "algorithm": [
+            "[P] R U R' F' R U R' U' R' F R2 U' R'",
+            "[P] + Jb perm"
+        ]
+    },
+    {
+        "name": "Diag-C",
+        "image": "assets/4x4/PLL/Diag-C.png",
+        "algorithm": [
+            "F R U' R' U' R U R' F' U' [P] U' R U R' U' R' F R F'", 
+            "Y perm (1° part) + U' [P] U' + Y perm (2° part)"
+        ]
+    },
+    {
+        "name": "Q",
+        "image": "assets/4x4/PLL/Q.png",
+        "algorithm": [
+            "x' R U' R' D R U R' D' R U R' D R U' R' D' x U [P]", 
+            "E perm + U [P]"
+        ]
+    },
+    {
+        "name": "Sa",
+        "image": "assets/4x4/PLL/Sa.png",
+        "algorithm": [
+            "F R U' R' U' R U R' F' R U R' U' R' F R F' U' [P]",
+            "Y perm + U' [P]"
+        ]
+    },
+    {
+        "name": "Sb",
+        "image": "assets/4x4/PLL/Sb.png",
+        "algorithm": [
+            "F R U' R' U' R U R' F' R U R' U' R' F R F' [P]",
+            "Y perm [P]"
+        ]
+    },
+    {
+        "name": "X",
+        "image": "assets/4x4/PLL/X.png",
+        "algorithm": [
+            "x' R U' R' D R U R' D' R U R' D R U' R' D' x [P]",
+            "E perm + [P]"
+        ]
+    },
+    {
+        "name": "Adj-Parity",
+        "image": "assets/4x4/PLL/Adj-Parity.png",
+        "algorithm": "R U R' U' [P] U' R U' R'"
+    },
+    {
+        "name": "O+",
+        "image": "assets/4x4/PLL/O+.png",
+        "algorithm": [
+            "M' U M2 U M2 U M' U2 M2 U [P]",
+            "Z perm + U [P]"
+        ]
+    },
+    {
+        "name": "O-",
+        "image": "assets/4x4/PLL/O-.png",
+        "algorithm": [
+            "M' U M2 U M2 U M' U2 M2 [P] U",
+            "Z perm + [P] U"
+        ]
+    },
+    {
+        "name": "Parity",
+        "image": "assets/4x4/PLL/Parity.png",
+        "algorithm": [
+            "l2 U2 l2 Uw2 l2 Uw2 [U2]",
+            "[P]"
+        ]
+    },
+    {
+        "name": "W",
+        "image": "assets/4x4/PLL/W.png",
+        "algorithm": [
+            "M2 U M U2 M' U M2 [P] U2",
+            "Ua perm + [P] U2"
+        ]
+    }
+]

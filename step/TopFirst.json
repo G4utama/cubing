@@ -3,15 +3,15 @@
     "steps": [
         {
             "name": "Top",
-            "image": "image/pyra/method/Top-L3C.png"
+            "image": "assets/pyra/method/Top-L3C.png"
         },
         {
             "name": "L3C",
-            "image": "image/pyra/method/L3C-L3E.png"
+            "image": "assets/pyra/method/L3C-L3E.png"
         },
         {
             "name": "L3E",
-            "image": "image/pyra/method/solved.png"
+            "image": "assets/pyra/method/solved.png"
         }
     ]
 }

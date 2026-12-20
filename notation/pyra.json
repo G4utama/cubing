@@ -1,22 +1,22 @@
 [
     {
-		"image": "image/pyra/R.png",
+		"image": "assets/pyra/R.png",
 		"move": "R"
     },
     {
-        "image": "image/pyra/L.png",
+        "image": "assets/pyra/L.png",
         "move": "L"
     },
     {
-        "image": "image/pyra/U.png",
+        "image": "assets/pyra/U.png",
         "move": "U"
     },
     {
-        "image": "image/pyra/B.png",
+        "image": "assets/pyra/B.png",
         "move": "B"
     },
     {
-        "image": "image/pyra/D.png",
+        "image": "assets/pyra/D.png",
         "move": "D"
     }
 ]

@@ -3,19 +3,19 @@
     "steps": [
         {
             "name": "FB",
-            "image": "image/3x3/method/FB-SB.png"
+            "image": "assets/3x3/method/FB-SB.png"
         },
         {
             "name": "SB",
-            "image": "image/3x3/method/SB-CLL.png"
+            "image": "assets/3x3/method/SB-CLL.png"
         },
         {
             "name": "CLL",
-            "image": "image/3x3/method/CLL-L6E.png"
+            "image": "assets/3x3/method/CLL-L6E.png"
         },
         {
             "name": "L6E",
-            "image": "image/3x3/method/solved.png"
+            "image": "assets/3x3/method/solved.png"
         }
     ]
 }

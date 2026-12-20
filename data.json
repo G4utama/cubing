@@ -6,6 +6,7 @@
             "OLL",
             "PLL",
             "COLL",
+            "WV",
             "OH-OLL",
             "OH-PLL"
         ],
@@ -159,13 +160,14 @@
         "id": "4x4",
         "name": "4x4",
         "sets": [
-            "OLL"
+            "OLL",
+            "PLL"
         ],
         "method": [
             {
                 "title": "Yau",
                 "text": [
-                    "Ortega consists of 6 steps:"
+                    "Yau consists of 6 steps:"
                 ],
                 "list": [
                     "F2C (First 2 Center)",
@@ -176,8 +178,36 @@
                     "3x3 Stage"
                 ],
                 "step": "Yau"
+            },
+            {
+                "title": "Hoya",
+                "text": [
+                    "Hoya consists of 5 steps:"
+                ],
+                "list": [
+                    "F4C (First 4 Center)",
+                    "Cross Edges",
+                    "L2C (Last 2 Center)",
+                    "L8E (Last 8 Edge)",
+                    "3x3 Stage"
+                ],
+                "step": "Hoya"
             }
-        ]
+        ],
+        "notes": {
+            "OLL": [
+                {
+                    "name": "OLL parity",
+                    "algorithm": "Rw U2 x Rw U2 Rw U2 Rw' U2 Lw U2 Rw' U2 Rw U2 Rw' U2 Rw'"
+                }
+            ],
+            "PLL": [
+                {
+                    "name": "PLL parity",
+                    "algorithm": "l2 U2 l2 Uw2 l2 Uw2 [U2]"
+                }
+            ]
+        }
     },
     {
         "id": "megaminx",
@@ -235,6 +265,18 @@
                     "L3E (Last 3 Edges) [5 alg]"
                 ],
                 "step": "TopFirst"
+            },
+            {
+                "title": "V First",
+                "text": [
+                    "V First consists of 3 steps:"
+                ],
+                "list": [
+                    "Orientate Tips",
+                    "V Bottom",
+                    "L4E"
+                ],
+                "step": "VFirst"
             }
         ],
         "notation": [
@@ -274,7 +316,29 @@
                 ],
                 "step": "skewb"
             }
-        ]
+        ],
+        "notes": {
+            "LL": [
+                {
+                    "name": "Sledgehammer",
+                    "algorithm": "R' F R F'"
+                },
+                {
+                    "name": "Hedgeslammer",
+                    "algorithm": "F R' F' R"
+                }
+            ],
+            "L4C": [
+                {
+                    "name": "Sledgehammer",
+                    "algorithm": "R' F R F'"
+                },
+                {
+                    "name": "Hedgeslammer",
+                    "algorithm": "F R' F' R"
+                }
+            ]
+        }
     },
     {
         "id": "SQ1",
@@ -314,6 +378,50 @@
                         ]
                     }
                 ]
+            }
+        ],
+        "notes": {
+            "PLL": [
+                {
+                    "name": "Parity",
+                    "algorithm": "/(3,3)/(1,0)/(-2,-2)/(2,0)/(2,2)/(-1,0)/(-3,-3)/(0,2)/(-2,-2)/"
+                }
+            ]
+        }
+    },
+    {
+        "id": "FTO",
+        "name": "FTO",
+        "sets": [
+            "L3E"
+        ],
+        "method": [
+            {
+                "title": "Bencisco",
+                "text": [
+                    "Bencisco consists of 4 steps:"
+                ],
+                "list": [
+                    "FB (First Block)",
+                    "M3C (Middle 3 Centers)",
+                    "L4C (Last 4 Corners)",
+                    "L3E (Last 3 Edges)"
+                ],
+                "step": "Bencisco"
+            }
+        ],
+        "notation": [
+            {
+                "text": [
+                    "There are 8 basic moves. There're also R', L', U', D', F', B', BR', BL'."
+                ],
+                "step": "fto"
+            },
+            {
+                "text": [
+                    "The cube rotations are written as the x, y, z, Bx axes. There are also x', y', z', Bx'."
+                ],
+                "step": "fto_rotation"
             }
         ]
     }

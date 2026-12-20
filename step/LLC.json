@@ -3,15 +3,15 @@
     "steps": [
         {
             "name": "FL",
-            "image": "image/skewb/method/FL-LL.png"
+            "image": "assets/skewb/method/FL-LL.png"
         },
         {
             "name": "LL",
-            "image": "image/skewb/method/LL-L4C.png"
+            "image": "assets/skewb/method/LL-L4C.png"
         },
         {
             "name": "L4C",
-            "image": "image/skewb/method/solved.png"
+            "image": "assets/skewb/method/solved.png"
         }
     ]
 }

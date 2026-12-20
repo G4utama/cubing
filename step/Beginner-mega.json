@@ -3,31 +3,31 @@
     "steps": [
         {
             "name": "star",
-            "image": "image/megaminx/method/star-F2L.png"
+            "image": "assets/megaminx/method/star-F2L.png"
         },
         {
             "name": "F2L",
-            "image": "image/megaminx/method/F2L-S2L.png"
+            "image": "assets/megaminx/method/F2L-S2L.png"
         },
         {
             "name": "S2L",
-            "image": "image/megaminx/method/S2L-EO.png"
+            "image": "assets/megaminx/method/S2L-EO.png"
         },
         {
             "name": "EO",
-            "image": "image/megaminx/method/EO-CO.png"
+            "image": "assets/megaminx/method/EO-CO.png"
         },
         {
             "name": "CO",
-            "image": "image/megaminx/method/CO-EP.png"
+            "image": "assets/megaminx/method/CO-EP.png"
         },
         {
             "name": "EP",
-            "image": "image/megaminx/method/EP-CP.png"
+            "image": "assets/megaminx/method/EP-CP.png"
         },
         {
             "name": "CP",
-            "image": "image/megaminx/method/solved.png"
+            "image": "assets/megaminx/method/solved.png"
         }
     ]
 }

@@ -69,8 +69,46 @@ a[aria-current] {
 }
 
 .home {
-    /* grid-template-columns: repeat(auto-fill,minmax(170px,1fr)); */
     grid-template-columns: repeat(4,1fr);
+    justify-content: center;
+}
+
+.home .card > a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.home .sets {
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    flex: 1;
+    grid-auto-rows: 1fr;
+}
+
+.home .sets a {
+    justify-content: center;
+}
+
+.home .sets a:last-child:nth-child(odd) {
+    grid-column: span 1;
+}
+
+.home .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.home .card:first-child {
+    grid-column: 1 / -1;
+}
+
+.home .card:first-child .sets {
+    grid-template-columns: repeat(4,1fr);
+}
+
+.home .card:first-child .sets a {
+    grid-column: auto;
 }
 
 .card {

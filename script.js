@@ -26,10 +26,12 @@ async function render() {
     scrollTo(0, 0);
     if (!p) {
         main.innerHTML = '<h1>Cubing</h1><div class="grid home">' + PUZZLES.map(x =>
-            `<a class="card" href="#${x.id}"><img src="image/${x.id}/cube.png" alt=""><br>${x.name}</a>`).join('') + '</div>';
+            `<div class="card"><a href="#${x.id}"><img src="assets/${x.id}/cube.png" alt=""><br>${x.name}</a>` +
+            `<div class="tabs sets">${x.sets.map(s => link(`#${x.id}/${s}`, `<img src="assets/${x.id}/${s}/cube.png" alt="">${s.replace('-', ' ')}`)).join('')}</div></div>`
+        ).join('') + '</div>';
         return;
     }
-    main.innerHTML = `<h1>${p.name}</h1><div class="tabs">${link('#' + p.id, 'Method', !set)}${p.notation ? link(`#${p.id}/Notation`, 'Notation', set === 'Notation') : ''}</div><div class="tabs sets">${p.sets.map(s => link(`#${p.id}/${s}`, `<img src="image/${p.id}-${s}/cube.png" alt="">${s.replace('-', ' ')}`, s === set)).join('')}</div><div id="body"></div>`;
+    main.innerHTML = `<h1>${p.name}</h1><div class="tabs">${link('#' + p.id, 'Method', !set)}${p.notation ? link(`#${p.id}/Notation`, 'Notation', set === 'Notation') : ''}</div><div class="tabs sets">${p.sets.map(s => link(`#${p.id}/${s}`, `<img src="assets/${p.id}/${s}/cube.png" alt="">${s.replace('-', ' ')}`, s === set)).join('')}</div><div id="body"></div>`;
     const body = document.getElementById('body');
     try {
         if (!set || set === 'Notation') {
@@ -47,7 +49,7 @@ async function render() {
             return;
         }
         const data = await json(`table/${p.id}-${set}.json`);
-        body.innerHTML = '<input type="search" placeholder="Search by name or moves" aria-label="Search algorithms"><p>' + data.length + ' algorithms</p><div class="grid">' + data.map(d =>
+        body.innerHTML = '<input type="search" placeholder="Search by name or moves" aria-label="Search algorithms"><p>' + data.length + ' algorithms</p>' + (p.notes?.[set] || []).map(n => `<p>${n.name}<button class="alg">${n.algorithm}</button></p>`).join('') + '<div class="grid">' + data.map(d =>
             `<div class="card"><h3>${list(d.name).join(' / ')}</h3>${list(d.image).map(i => `<img src="${i}" alt="" loading="lazy">`).join('')}${list(d.algorithm).map(a => `<button class="alg">${a}</button>`).join('')}</div>`).join('') + '</div>';
         body.querySelector('input').oninput = e => {
             const q = e.target.value.toLowerCase();
@@ -62,7 +64,7 @@ main.addEventListener('click', async e => {
     if (!b) return;
     const text = b.textContent;
     try { await navigator.clipboard.writeText(text); } catch { return; }
-    b.textContent = 'Copied ✓';
+    b.textContent = 'Copied!';
     setTimeout(() => b.textContent = text, 800);
 });
 addEventListener('hashchange', render);

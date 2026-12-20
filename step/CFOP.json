@@ -3,20 +3,20 @@
     "steps": [
         {
             "name": "Cross",
-            "image": "image/3x3/method/cross-F2L.png",
+            "image": "assets/3x3/method/cross-F2L.png",
             "hover": ""
         },
         {
             "name": "F2L",
-            "image": "image/3x3/method/F2L-OLL.png"
+            "image": "assets/3x3/method/F2L-OLL.png"
         },
         {
             "name": "OLL",
-            "image": "image/3x3/method/OLL-PLL.png"
+            "image": "assets/3x3/method/OLL-PLL.png"
         },
         {
             "name": "PLL",
-            "image": "image/3x3/method/solved.png"
+            "image": "assets/3x3/method/solved.png"
         }
     ]
 }

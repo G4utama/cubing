@@ -3,19 +3,19 @@
     "steps": [
         {
             "name": "Cube",
-            "image": "image/SQ1/method/Cube-F2B.png"
+            "image": "assets/SQ1/method/Cube-F2B.png"
         },
         {
             "name": "F2B",
-            "image": "image/SQ1/method/F2B-DF+CP.png"
+            "image": "assets/SQ1/method/F2B-DF+CP.png"
         },
         {
             "name": "DF+CP",
-            "image": "image/SQ1/method/DF+CP-EPLL.png"
+            "image": "assets/SQ1/method/DF+CP-EPLL.png"
         },
         {
             "name": "EPLL",
-            "image": "image/SQ1/method/solved.png"
+            "image": "assets/SQ1/method/solved.png"
         }
     ]
 }

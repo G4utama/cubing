@@ -1,0 +1,149 @@
+[
+    {
+        "name": "01",
+        "image": "assets/3x3/WV/01.png",
+        "algorithm": "L' U2 R U R' U2 L"
+    },
+    {
+        "name": "02",
+        "image": "assets/3x3/WV/02.png",
+        "algorithm": "R U' R'"
+    },
+    {
+        "name": "03",
+        "image": "assets/3x3/WV/03.png",
+        "algorithm": "U' R' F R (U R U' R') F'"
+    },
+    {
+        "name": "04",
+        "image": "assets/3x3/WV/04.png",
+        "algorithm": "R2 D R' U' R D' R2"
+    },
+    {
+        "name": "05",
+        "image": "assets/3x3/WV/05.png",
+        "algorithm": "(R U' R' U) R' U' R U' R' U2 R"
+    },
+    {
+        "name": "06",
+        "image": "assets/3x3/WV/06.png",
+        "algorithm": "U' R U' R' U2 R U' R' U2 R U R'"
+    },
+    {
+        "name": "07",
+        "image": "assets/3x3/WV/07.png",
+        "algorithm": "(R U R' U') R U' R'"
+    },
+    {
+        "name": "08",
+        "image": "assets/3x3/WV/08.png",
+        "algorithm": "U (R U' R' U) R U2 R'"
+    },
+    {
+        "name": "09",
+        "image": "assets/3x3/WV/09.png",
+        "algorithm": [
+            "(R U' R' U) R U2 R2 U' R2 U' R2 U2 R",
+            "R U' R' U + OLL 22"
+        ]
+    },
+    {
+        "name": "10",
+        "image": "assets/3x3/WV/10.png",
+        "algorithm": [
+            "R U R2 U' R2 U' R2 U2 R",
+            "R U + OLL 22 (2° part)"
+        ]
+    },
+    {
+        "name": "11",
+        "image": "assets/3x3/WV/11.png",
+        "algorithm": [
+            "U R' U' R2 U' R2 U2 R",
+            "U R' + OLL 22 (2° part)"
+        ]
+    },
+    {
+        "name": "12",
+        "image": "assets/3x3/WV/12.png",
+        "algorithm": "U' R' F2 R F2 U L' U L"
+    },
+    {
+        "name": "13",
+        "image": "assets/3x3/WV/13.png",
+        "algorithm": "U R U2 R2 U' R U' R' U2 R"
+    },
+    {
+        "name": "14",
+        "image": "assets/3x3/WV/14.png",
+        "algorithm": "U R2 D R' U2 R D' R2"
+    },
+    {
+        "name": "15",
+        "image": "assets/3x3/WV/15.png",
+        "algorithm": "U' L' (U R U' R') L"
+    },
+    {
+        "name": "16",
+        "image": "assets/3x3/WV/16.png",
+        "algorithm": "U R U' R' U' R' F R U R U' R' F'"
+    },
+    {
+        "name": "17",
+        "image": "assets/3x3/WV/17.png",
+        "algorithm": "U' R' F' R U2 R U2 R' F"
+    },
+    {
+        "name": "18",
+        "image": "assets/3x3/WV/18.png",
+        "algorithm": "U R U2 R'"
+    },
+    {
+        "name": "19",
+        "image": "assets/3x3/WV/19.png",
+        "algorithm": "R U' R D' R U2 R' D R U2 R"
+    },
+    {
+        "name": "20",
+        "image": "assets/3x3/WV/20.png",
+        "algorithm": [
+            "R U' R' U' R U R' U R U2 R'",
+            "R U' R' U' + OLL 27"
+        ]
+    },
+    {
+        "name": "21",
+        "image": "assets/3x3/WV/21.png",
+        "algorithm": "R U' R2 U2 R U R' U R"
+    },
+    {
+        "name": "22",
+        "image": "assets/3x3/WV/22.png",
+        "algorithm": "R2 D R' U R D' R' U2 R'"
+    },
+    {
+        "name": "23",
+        "image": "assets/3x3/WV/23.png",
+        "algorithm": "U R' U L U' R2 U L' U R'"
+    },
+    {
+        "name": "24",
+        "image": "assets/3x3/WV/24.png",
+        "algorithm": "U 2(R U' R' U) R U2 R'"
+    },
+    {
+        "name": "25",
+        "image": "assets/3x3/WV/25.png",
+        "algorithm": "U R U2 R2 U2 R U R' U R"
+    },
+    {
+        "name": "26",
+        "image": "assets/3x3/WV/26.png",
+        "algorithm": "R U' R2 U' R U' R' U2 R"
+    },
+    {
+        "name": "27",
+        "image": "assets/3x3/WV/27.png",
+        "algorithm": "2(R U R' U') R U' R'"
+    }
+]

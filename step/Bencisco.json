@@ -1,0 +1,21 @@
+{
+    "scramble": "",
+    "steps": [
+        {
+            "name": "FB",
+            "image": "assets/fto/method/FB.png"
+        },
+        {
+            "name": "M3C",
+            "image": "assets/fto/method/M3C.png"
+        },
+        {
+            "name": "L4C",
+            "image": "assets/fto/method/L4C.png"
+        },
+        {
+            "name": "L3C",
+            "image": "assets/fto/method/L3C.png"
+        }
+    ]
+}

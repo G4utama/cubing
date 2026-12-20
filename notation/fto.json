@@ -1,0 +1,34 @@
+[
+    {
+		"image": "assets/fto/R.png",
+		"move": "R"
+    },
+    {
+        "image": "assets/fto/L.png",
+        "move": "L"
+    },
+    {
+        "image": "assets/fto/U.png",
+        "move": "U"
+    },
+    {
+        "image": "assets/fto/D.png",
+        "move": "D"
+    },
+    {
+        "image": "assets/fto/F.png",
+        "move": "F"
+    },
+    {
+        "image": "assets/fto/B.png",
+        "move": "B"
+    },
+    {
+        "image": "assets/fto/BR.png",
+        "move": "BR"
+    },
+    {
+        "image": "assets/fto/BL.png",
+        "move": "BL"
+    }
+]
