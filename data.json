@@ -390,7 +390,7 @@
         }
     },
     {
-        "id": "FTO",
+        "id": "fto",
         "name": "FTO",
         "sets": [
             "L3E"
