@@ -1,12 +1,12 @@
 [
     {
         "name": "Cw",
-        "image": "assets/fto-L3E/Cw.png",
+        "image": "assets/fto/L3E/Cw.png",
         "algorithm": "Bx BR D' BR U BR' D BR U' BR Bx' U"
     },
     {
         "name": "Ccw",
-        "image": "assets/fto-L3E/Ccw.png",
+        "image": "assets/fto/L3E/Ccw.png",
         "algorithm": "Bx BR' U BR' D' BR U' BR' D BR' Bx' U'"
     }
 ]

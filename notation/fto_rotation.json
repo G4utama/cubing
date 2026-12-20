@@ -1,18 +1,18 @@
 [
     {
-		"image": "assets/fto/x.png",
+		"image": "assets/fto/notation/x.png",
 		"move": "x"
     },
     {
-        "image": "assets/fto/y.png",
+        "image": "assets/fto/notation/y.png",
         "move": "y"
     },
     {
-        "image": "assets/fto/z.png",
+        "image": "assets/fto/notation/z.png",
         "move": "z"
     },
     {
-		"image": "assets/fto/Bx.png",
+		"image": "assets/fto/notation/Bx.png",
 		"move": "Bx"
     }
 ]
