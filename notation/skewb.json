@@ -1,18 +1,18 @@
 [
     {
-		"image": "assets/skewb/R.png",
+		"image": "assets/skewb/notation/R.png",
 		"move": "R"
     },
     {
-        "image": "assets/skewb/L.png",
+        "image": "assets/skewb/notation/L.png",
         "move": "L"
     },
     {
-        "image": "assets/skewb/F.png",
+        "image": "assets/skewb/notation/F.png",
         "move": "F"
     },
     {
-        "image": "assets/skewb/U.png",
+        "image": "assets/skewb/notation/U.png",
         "move": "U"
     }
 ]

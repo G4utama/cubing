@@ -1,26 +1,26 @@
 [
     {
-		"image": "assets/3x3/U'.png",
+		"image": "assets/3x3/notation/U'.png",
 		"move": "U'"
     },
     {
-        "image": "assets/3x3/D'.png",
+        "image": "assets/3x3/notation/D'.png",
         "move": "D'"
     },
     {
-        "image": "assets/3x3/R'.png",
+        "image": "assets/3x3/notation/R'.png",
         "move": "R'"
     },
     {
-        "image": "assets/3x3/L'.png",
+        "image": "assets/3x3/notation/L'.png",
         "move": "L'"
     },
     {
-        "image": "assets/3x3/F'.png",
+        "image": "assets/3x3/notation/F'.png",
         "move": "F'"
     },
     {
-        "image": "assets/3x3/B'.png",
+        "image": "assets/3x3/notation/B'.png",
         "move": "B'"
     }
 ]

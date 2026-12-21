@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Sune",
+        "image": "assets/3x3/OLL/27.png",
+        "algorithm": "R U R' U R U2 R'"
+    },
+    {
+        "name": "Antisune",
+        "image": "assets/3x3/OLL/26.png",
+        "algorithm": "R U2 R' U' R U' R'"
+    },
+    {
+        "name": "H",
+        "image": "assets/3x3/OLL/21.png",
+        "algorithm": "R U R' U R U' R' U R U2 R'"
+    },
+    {
+        "name": "Pi",
+        "image": "assets/3x3/OLL/22.png",
+        "algorithm": "R U2 R2 U' R2 U' R2 U2 R"
+    },
+    {
+        "name": "U",
+        "image": "assets/3x3/OLL/23.png",
+        "algorithm": "R2 D' R U2 R' D R U2 R"
+    },
+    {
+        "name": "T",
+        "image": "assets/3x3/OLL/24.png",
+        "algorithm": "r U R' U' r' F R F'"
+    },
+    {
+        "name": "L",
+        "image": "assets/3x3/OLL/25.png",
+        "algorithm": "F' r U R' U' r' F R"
+    }
+]

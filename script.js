@@ -1,6 +1,7 @@
 const main = document.querySelector('main'), nav = document.querySelector('nav');
 const json = f => fetch(f).then(r => { if (!r.ok) throw Error(f); return r.json(); });
 let PUZZLES = [];
+let stopTrain = null;
 const list = v => [].concat(v);
 const link = (href, text, on) => `<a href="${href}" ${on ? 'aria-current="page"' : ''}>${text}</a>`;
 
@@ -18,6 +19,7 @@ const build = (heading, sections, kind) => `<h2>${heading}</h2>` + sections.map(
 ].join('')).join('');
 
 async function render() {
+    if (stopTrain) { stopTrain(); stopTrain = null; }
     const route = location.hash.slice(1);
     const p = PUZZLES.find(x => route === x.id || route.startsWith(x.id + '/'));
     const set = p && route.split('/')[1];
@@ -31,9 +33,17 @@ async function render() {
         ).join('') + '</div>';
         return;
     }
-    main.innerHTML = `<h1>${p.name}</h1><div class="tabs">${link('#' + p.id, 'Method', !set)}${p.notation ? link(`#${p.id}/Notation`, 'Notation', set === 'Notation') : ''}</div><div class="tabs sets">${p.sets.map(s => link(`#${p.id}/${s}`, `<img src="assets/${p.id}/${s}/cube.png" alt="">${s.replace('-', ' ')}`, s === set)).join('')}</div><div id="body"></div>`;
+    main.innerHTML = `<h1>${p.name}</h1><div class="tabs">
+        ${link('#' + p.id, 'Method', !set)}
+        ${p.notation ? link(`#${p.id}/Notation`, 'Notation', set === 'Notation') : ''}
+        ${link(`#${p.id}/Train`, 'Train', set === 'Train')}
+    </div><div class="tabs sets">${p.sets.map(s => link(`#${p.id}/${s}`, `<img src="assets/${p.id}/${s}/cube.png" alt="">${s.replace('-', ' ')}`, s === set)).join('')}</div><div id="body"></div>`;
     const body = document.getElementById('body');
     try {
+        if (set === 'Train') {
+            stopTrain = startTrain(p, body);
+            return;
+        }
         if (!set || set === 'Notation') {
             body.innerHTML = set ? build('', p.notation, 'notation') : build('', p.method, 'step');
             for (const el of body.querySelectorAll('.step, .notation')) {

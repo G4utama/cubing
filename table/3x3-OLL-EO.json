@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Dot",
+        "image": "assets/3x3/OLL-EO/Dot.png",
+        "algorithm": "F (R U R' U') F' U2 F (U R U' R') F'"
+    },
+    {
+        "name": "Line",
+        "image": "assets/3x3/OLL-EO/Line.png",
+        "algorithm": "F (R U R' U') F'"
+    },
+    {
+        "name": "Small L",
+        "image": "assets/3x3/OLL-EO/SmallL.png",
+        "algorithm": "F (U R U' R') F'"
+    }
+]

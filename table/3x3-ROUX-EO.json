@@ -1,0 +1,90 @@
+[
+    {
+        "name": "1 Top 1 Bottom",
+        "image": [
+            "assets/3x3/ROUX-EO/TopF.png",
+            "assets/3x3/ROUX-EO/BotB.png"
+        ],
+        "algorithm": "M' U' M' U' M U' M'"
+    },
+    {
+        "name": "1 Top 1 Bot",
+        "image": [
+            "assets/3x3/ROUX-EO/TopB.png",
+            "assets/3x3/ROUX-EO/BotF.png"
+        ],
+        "algorithm": "M U M U M' U M"
+    },
+    {
+        "name": "2 Top 2 Bot",
+        "image": [
+            "assets/3x3/ROUX-EO/TopRL.png",
+            "assets/3x3/ROUX-EO/BotFB.png"
+        ],
+        "algorithm": "M' U2 M' U2 M U' M'"
+    },
+    {
+        "name": "2 Top Adj",
+        "image": [
+            "assets/3x3/ROUX-EO/TopLB.png",
+            "assets/3x3/ROUX-EO/Bot.png"
+        ],
+        "algorithm": "M' U M' U2 M' U' M'"
+    },
+    {
+        "name": "2 Top Adj 2 Bot",
+        "image": [
+            "assets/3x3/ROUX-EO/TopLB.png",
+            "assets/3x3/ROUX-EO/BotFB.png"
+        ],
+        "algorithm": "M2 U' M' U' M'"
+    },
+    {
+        "name": "2 Top Opp",
+        "image": [
+            "assets/3x3/ROUX-EO/TopFB.png",
+            "assets/3x3/ROUX-EO/Bot.png"
+        ],
+        "algorithm": "M' U' M U M' U' M'"
+    },
+    {
+        "name": "4 Top",
+        "image": [
+            "assets/3x3/ROUX-EO/Top4.png",
+            "assets/3x3/ROUX-EO/Bot.png"
+        ],
+        "algorithm": "M' U2 M' U2 M' U' M'"
+    },
+    {
+        "name": "All 6",
+        "image": [
+            "assets/3x3/ROUX-EO/Top4.png",
+            "assets/3x3/ROUX-EO/BotFB.png"
+        ],
+        "algorithm": "M' U' M' U2 M' U' M U' M' U' M'"
+    },
+    {
+        "name": "Arrow F",
+        "image": [
+            "assets/3x3/ROUX-EO/TopArrowF.png",
+            "assets/3x3/ROUX-EO/BotF.png"
+        ],
+        "algorithm": "M' U M'"
+    },
+    {
+        "name": "Arrow B",
+        "image": [
+            "assets/3x3/ROUX-EO/TopArrowB.png",
+            "assets/3x3/ROUX-EO/BotB.png"
+        ],
+        "algorithm": "M U M'"
+    },
+    {
+        "name": "Bottom 2",
+        "image": [
+            "assets/3x3/ROUX-EO/Top.png",
+            "assets/3x3/ROUX-EO/BotFB.png"
+        ],
+        "algorithm": "M' U' M' U M U' M'"
+    }
+]

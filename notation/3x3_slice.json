@@ -1,14 +1,14 @@
 [
     {
-		"image": "assets/3x3/M.png",
+		"image": "assets/3x3/notation/M.png",
 		"move": "M"
     },
     {
-        "image": "assets/3x3/E.png",
+        "image": "assets/3x3/notation/E.png",
         "move": "E"
     },
     {
-        "image": "assets/3x3/S.png",
+        "image": "assets/3x3/notation/S.png",
         "move": "S"
     }
 ]

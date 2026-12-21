@@ -3,7 +3,7 @@
     --card: #202020;
     --fg: #eee;
     --line: #333;
-    --accent: #35d46a;
+    --accent: #00ff00;
 }
 
 * {
@@ -49,6 +49,11 @@ nav a,
     color: var(--fg);
     text-decoration: none;
     white-space: nowrap;
+}
+
+nav :hover, .home :hover, .tabs :hover{
+    border-color: var(--accent);
+    color: var(--accent);
 }
 
 a[aria-current] {
@@ -194,4 +199,63 @@ li .alg {
 
 .step figure {
     margin: 0;
+}
+
+/* Timer */
+
+.train-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.train-controls select,
+.train-controls button {
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--card);
+    color: inherit;
+    font: inherit;
+}
+
+.train-scramble {
+    font: 18px ui-monospace, monospace;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.train-timer {
+    padding: 48px 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+    font: 700 4rem ui-monospace, monospace;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+}
+
+.train-timer.holding {
+    color: #e33;
+}
+
+.train-timer.running {
+    color: var(--accent);
+}
+
+.train-note {
+    text-align: center;
+    opacity: 0.7;
+}
+
+.train-result {
+    text-align: center;
+}
+
+.train-result img{
+    width: 128px;
 }

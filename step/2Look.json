@@ -1,0 +1,30 @@
+{
+    "scramble": "D U F2 L2 U' B2 F2 D L2 U R' F' D R' F' U L D' F' D R2",
+    "steps": [
+        {
+            "name": "Cross",
+            "image": "assets/3x3/method/Cross.png",
+            "hover": ""
+        },
+        {
+            "name": "F2L",
+            "image": "assets/3x3/method/F2L.png"
+        },
+        {
+            "name": "OLL EO",
+            "image": "assets/3x3/method/F2L_.png"
+        },
+        {
+            "name": "OLL CO",
+            "image": "assets/3x3/method/OLL.png"
+        },
+        {
+            "name": "PLL CP",
+            "image": "assets/3x3/method/COLL.png"
+        },
+        {
+            "name": "PLL EP",
+            "image": "assets/3x3/method/Solved.png"
+        }
+    ]
+}

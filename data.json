@@ -5,10 +5,15 @@
         "sets": [
             "OLL",
             "PLL",
+            "OH-OLL",
+            "OH-PLL",
             "COLL",
             "WV",
-            "OH-OLL",
-            "OH-PLL"
+            "ROUX-EO",
+            "OLL-EO",
+            "OLL-CO",
+            "PLL-CP",
+            "PLL-EP"
         ],
         "method": [
             {
@@ -51,20 +56,30 @@
             {
                 "title": "ZZ",
                 "text": [
-                    "ZZ consists of 3 steps:"
+                    "ZZ consists of 4 steps:"
                 ],
                 "list": [
                     "EO (Edge Orientation) + Cross",
                     "F2L (First 2 Layer) without cube rotation",
-                    {
-                        "text": "LL (Last Layer), there's 2 options:",
-                        "options": [
-                            "ZBLL (ZB Last Layer) [493 alg]",
-                            "COLL (Corner Orientation of the Last Layer) + EPLL (Edge Permutation of Last Layer) [42+4 alg]"
-                        ]
-                    }
+                    "COLL (Corner Orientation of the Last Layer) [42 alg]",
+                    "EPLL (Edge Permutation of Last Layer) [4 alg]"
                 ],
                 "step": "ZZ"
+            },
+            {
+                "title": "2 Look",
+                "text": [
+                    "2 Look consists of 6 steps:"
+                ],
+                "list": [
+                    "Cross",
+                    "F2L (First 2 Layer)",
+                    "OLL EO (OLL Edge Orientation) [3 alg]",
+                    "OLL CO (OLL Corner Orientation) [7 alg]",
+                    "PLL CP (PLL Corner Permutation) [2 alg]",
+                    "PLL EP (PLL Edge Permutation) [4 alg]"
+                ],
+                "step": "2Look"
             }
         ],
         "notation": [

@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Ua",
+        "image": "assets/3x3/PLL/Ua.png",
+        "algorithm": "M2 U M U2 M' U M2"
+    },
+    {
+        "name": "Ub",
+        "image": "assets/3x3/PLL/Ub.png",
+        "algorithm": "M2 U' M U2 M' U' M2"
+    },
+    {
+        "name": "H",
+        "image": "assets/3x3/PLL/H.png",
+        "algorithm": "M2 U M2 U2 M2 U M2"
+    },
+    {
+        "name": "Z",
+        "image": "assets/3x3/PLL/Z.png",
+        "algorithm": "M' U M2 U M2 U M' U2 M2 U'"
+    }
+]

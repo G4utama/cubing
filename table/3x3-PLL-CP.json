@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Swap",
+        "image": "assets/3x3/PLL-CP/Swap.png",
+        "algorithm": "R U R' U' R' F R2 U' R' U' R U R' F'"
+    },
+    {
+        "name": "Diag",
+        "image": "assets/3x3/PLL-CP/Diag.png",
+        "algorithm": "F R U' R' U' R U R' F' R U R' U' R' F R F'"
+    }
+]
